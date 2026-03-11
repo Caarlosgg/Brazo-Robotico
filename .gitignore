@@ -1,0 +1,12 @@
+# Entorno virtual
+venv/
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos generados por el entrenamiento
+modelo_robot.zip
+learning_curve.png
+trajectory_plot.png

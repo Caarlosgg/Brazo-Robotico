@@ -1,0 +1,25 @@
+# =============================================================================
+# Dependencias del proyecto: Control de Brazo Robótico con Aprendizaje por Refuerzo
+# =============================================================================
+# Instalar con: pip install -r requirements.txt
+
+# Framework de entornos de simulación para RL
+gymnasium==0.29.1
+
+# Biblioteca de aprendizaje profundo (backend de las redes neuronales)
+torch>=2.0.0
+
+# Implementaciones robustas de algoritmos de RL (incluye PPO)
+stable-baselines3==2.3.2
+
+# Computación numérica y álgebra lineal
+numpy>=1.24.0
+
+# Generación de gráficos y visualizaciones
+matplotlib>=3.7.0
+
+# Barra de progreso para el entrenamiento
+tqdm>=4.65.0
+
+# Formato enriquecido de consola (requerido por stable-baselines3 para progress_bar)
+rich>=13.0.0
