@@ -319,11 +319,4 @@ Durante el desarrollo y entrenamiento del sistema, se obtuvieron las siguientes 
 
 7. **La curva de aprendizaje muestra convergencia rápida:** La recompensa media sube rápidamente durante los primeros 100,000 pasos y se estabiliza alrededor de +59, indicando que la mayor parte del aprendizaje ocurre en las fases tempranas del entrenamiento.
 
----
 
-## Referencias
-
-- Schulman, J., Wolski, F., Dhariwal, P., Radford, A., & Klimov, O. (2017). *Proximal Policy Optimization Algorithms*. arXiv:1707.06347.
-- Brockman, G., Cheung, V., Pettersson, L., et al. (2016). *OpenAI Gym*. arXiv:1606.01540.
-- Raffin, A., Hill, A., Gleave, A., et al. (2021). *Stable-Baselines3: Reliable Reinforcement Learning Implementations*. Journal of Machine Learning Research, 22(268), 1-8.
-- Sutton, R. S., & Barto, A. G. (2018). *Reinforcement Learning: An Introduction* (2nd ed.). MIT Press.
